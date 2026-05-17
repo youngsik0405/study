@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>게시글 등록</title>
+    <script src="board.js" defer></script>
+</head>
+<body>
+<h2>게시글 등록</h2>
+
+제목: <input type="text" id="title"><br><br>
+내용: <textarea id="content"></textarea><br><br>
+이메일: <input type="email" id="email"><br><br>
+
+<!-- multiple: 여러 파일 동시 선택 가능 -->
+파일명: <input type="file" id="fileInput" multiple>
+<button onclick="addFile()">파일 추가</button>
+<!-- 추가된 파일 목록 표시 영역 -->
+<ul id="fileList"></ul><br><br>
+
+<button onclick="submit()">등록</button>
+
+<!-- 등록 결과 메시지 표시 영역 -->
+<p id="result"></p>
+</body>
+</html>
